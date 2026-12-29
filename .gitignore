@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# date si artefacte generate
+data/
+*.pth
+submission*.csv
+
+.venv/
+venv/
+.idea/
+.vscode/
